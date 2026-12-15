@@ -1,7 +1,3 @@
-# Gifts Large and Small (ACM 2000 Problem D) - sample polygons
-# Format:
-#   name,x,y  (vertices in connection order; use commas)
-# A blank line or a new header line separates one gift from the next.
 triangle,-3,5
 triangle,7,9
 triangle,17,5
