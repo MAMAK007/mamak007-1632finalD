@@ -1,0 +1,24 @@
+# gifts-template.csv - Data file template for Gifts Large and Small
+#
+# HOW TO FORMAT YOUR DATA:
+#   1. One VERTEX per line, in the format:  giftName,xCoordinate,yCoordinate
+#   2. Vertices for the same gift MUST be consecutive and share the same name;
+#      list them in the order they connect around the edge of the shape.
+#   3. A gift needs at least 3 vertices.
+#   4. Separate gifts with EITHER a blank line OR a new gift name.
+#   5. Lines starting with '#' are comments and are ignored.
+#   6. Extra spaces around values are fine. Decimal numbers are allowed.
+#   7. Malformed lines (missing fields, non-numeric coordinates) are skipped
+#      with a warning on the error stream - the rest of the file still loads.
+#
+# EXAMPLE - two gifts from the official problem statement sample:
+# (delete the lines below and add your own, or keep them to try it out)
+
+triangle,-3,5
+triangle,7,9
+triangle,17,5
+
+square,10,10
+square,10,20
+square,20,20
+square,20,10
